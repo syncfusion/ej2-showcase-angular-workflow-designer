@@ -1,0 +1,7 @@
+.vscode/
+node_modules/
+dist/
+.angular/
+out-tsc/
+coverage/
+src/app/services/build-config.ts
